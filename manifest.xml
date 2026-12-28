@@ -1,15 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="TaskPaneApp">
-  <Id>1c0bd9dd-ee1e-4e26-9982-826216aae609</Id>
-  <Version>1.0.0.0</Version>
-  <ProviderName>Entregas</ProviderName>
-  <DefaultLocale>pt-BR</DefaultLocale>
-  <DisplayName DefaultValue="Entregas"/>
-  <Description DefaultValue="Monitoramento de entregas"/>
-  <IconUrl DefaultValue="https://sav-ses.github.io/painel-entregas/icone.png"/>
-  <HighResolutionIconUrl DefaultValue="https://sav-ses.github.io/painel-entregas/icone.png"/>
-  <SupportUrl DefaultValue="https://sav-ses.github.io/painel-entregas/index.html"/>
-  <Hosts><Host Name="Workbook"/></Hosts>
-  <DefaultSettings><SourceLocation DefaultValue="https://sav-ses.github.io/painel-entregas/index.html"/></DefaultSettings>
-  <Permissions>ReadDocument</Permissions>
+<Id>1c0bd9dd-ee1e-4e26-9982-826216aae609</Id>
+<Version>1.0.0.0</Version>
+<ProviderName>Entregas</ProviderName>
+<DefaultLocale>pt-BR</DefaultLocale>
+<DisplayName DefaultValue="Entregas"/>
+<Description DefaultValue="Monitoramento de entregas"/>
+<IconUrl DefaultValue="https://sav-ses.github.io/dlvRDbeta/icone.png"/>
+<HighResolutionIconUrl DefaultValue="https://sav-ses.github.io/dlvRDbeta/icone.png"/>
+<SupportUrl DefaultValue="https://sav-ses.github.io/dlvRDbeta/index.html"/>
+<Hosts>
+<Host Name="Workbook"/>
+</Hosts>
+<DefaultSettings>
+<SourceLocation DefaultValue="https://sav-ses.github.io/dlvRDbeta/index.html"/>
+</DefaultSettings>
+<Permissions>ReadDocument</Permissions>
 </OfficeApp>
