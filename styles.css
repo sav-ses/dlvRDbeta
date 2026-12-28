@@ -1,0 +1,20 @@
+:root{--azul:#17476b;--verde:#3d8066;--linha:#d8e0e6;--fundo:#f3f6f8;--texto:#1f2d38}
+*{box-sizing:border-box}body{margin:0;font:13px "Segoe UI",sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:var(--azul);color:#fff;padding:12px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}
+h1{font-size:17px;margin:0}h2{font-size:13px;margin:0 0 8px;color:var(--azul)}header p{grid-column:1/-1;margin:0;font-size:11px}
+button,input,select{font:inherit;padding:6px 8px;border:1px solid var(--linha);border-radius:2px;background:#fff;color:var(--texto);min-width:0}
+button{cursor:pointer}button:disabled{opacity:.5}.link{border:0;background:none;color:var(--azul);text-decoration:underline}
+section{background:#fff;border-bottom:1px solid var(--linha);padding:12px}
+.filtros{display:grid;grid-template-columns:1fr 1fr;gap:6px}#busca{grid-column:1/-1}
+#msg:not(:empty){padding:10px 12px;background:#eaf1f7;border-left:4px solid var(--azul);white-space:pre-line;max-height:130px;overflow:auto}
+#kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}#kpis div{border-left:3px solid var(--verde);padding-left:8px}
+#kpis b{display:block;font-size:19px;color:var(--azul)}
+#rosca{display:flex;gap:14px;align-items:center}.anel{width:100px;height:100px;border-radius:50%;flex:none;-webkit-mask:radial-gradient(circle,#0000 54%,#000 55%);mask:radial-gradient(circle,#0000 54%,#000 55%)}
+.leg i{display:inline-block;width:9px;height:9px;margin-right:6px}
+.barras{max-height:190px;overflow:auto}.barra{display:grid;grid-template-columns:35% 1fr auto;gap:8px;margin-bottom:5px}
+.barra span:nth-child(2){background:var(--fundo)}.barra em{display:block;height:100%;background:var(--verde)}
+.rolagem{overflow:auto;max-height:420px}table{border-collapse:collapse;width:100%;min-width:620px}
+th,td{padding:6px;text-align:left;border-bottom:1px solid var(--linha);vertical-align:top}th{position:sticky;top:0;background:#e8eef3}
+th button{border:0;background:none;padding:0;font-weight:600}
+nav{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+@media(min-width:600px){.filtros{grid-template-columns:repeat(3,1fr) auto}#kpis{grid-template-columns:repeat(4,1fr)}}
